@@ -14,4 +14,4 @@ Check out [cse29](https://cse29.site/)!
 
 Here's a picture of Piplup!
 
-![Piplup](https://static.wikia.nocookie.net/charactercommunity/images/5/5f/Piplup%28PKMN%29.png/revision/latest/scale-to-width-down/1255?cb=20260708182453)
+![Piplup](https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/393.png)
